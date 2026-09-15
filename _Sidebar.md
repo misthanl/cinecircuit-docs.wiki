@@ -12,3 +12,4 @@
 - [媒体服务器与播放](https://github.com/misthanl/cinecircuit-docs/wiki/%E5%AA%92%E4%BD%93%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%B8%8E%E6%92%AD%E6%94%BE)
 - [插件与运行管理](https://github.com/misthanl/cinecircuit-docs/wiki/%E6%8F%92%E4%BB%B6%E4%B8%8E%E8%BF%90%E8%A1%8C%E7%AE%A1%E7%90%86)
 - [常见问题](https://github.com/misthanl/cinecircuit-docs/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+- [许可说明与免责声明](https://github.com/misthanl/cinecircuit-docs/wiki/%E8%AE%B8%E5%8F%AF%E8%AF%B4%E6%98%8E%E4%B8%8E%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E)

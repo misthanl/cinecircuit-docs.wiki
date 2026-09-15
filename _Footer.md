@@ -1,1 +1,1 @@
-[文档首页](https://github.com/misthanl/cinecircuit-docs/wiki/Home) · [文档仓库](https://github.com/misthanl/cinecircuit-docs)
+[文档首页](https://github.com/misthanl/cinecircuit-docs/wiki/Home) · [许可说明与免责声明](https://github.com/misthanl/cinecircuit-docs/wiki/%E8%AE%B8%E5%8F%AF%E8%AF%B4%E6%98%8E%E4%B8%8E%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E) · [文档仓库](https://github.com/misthanl/cinecircuit-docs)
